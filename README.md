@@ -47,7 +47,7 @@ When you receive a call, a custom ringtone plays to notify you. The ringtone rep
 
 ## ⚙ Dependencies
 
-- **Minecraft Spigot Server**: Version 1.21.4 or higher.
+- **Minecraft Spigot Server**: Version 1.16.5 or higher.
 - **Simple Voice Chat**: Version 2.5.27 or higher.
 
 ---
