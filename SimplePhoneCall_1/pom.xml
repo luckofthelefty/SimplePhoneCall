@@ -16,7 +16,7 @@
 
   <!-- REPOSITORIES -->
   <repositories>
-    <!-- Spigot Snapshots (for spigot-api 1.21.4-R0.1-SNAPSHOT) -->
+    <!-- Spigot Snapshots (for spigot-api 1.16.5-R0.1-SNAPSHOT) -->
     <repository>
       <id>spigotmc-repo</id>
       <url>https://hub.spigotmc.org/nexus/content/repositories/snapshots/</url>
@@ -32,16 +32,16 @@
 
   <!-- DEPENDENCIES -->
   <dependencies>
-    <!-- Spigot API (Ensure this version is actually available) -->
+    <!-- Spigot API -->
     <dependency>
       <groupId>org.spigotmc</groupId>
       <artifactId>spigot-api</artifactId>
-      <version>1.21.4-R0.1-SNAPSHOT</version>
+      <version>1.16.5-R0.1-SNAPSHOT</version>
       <!-- 'provided' means Spigot itself provides these classes at runtime -->
       <scope>provided</scope>
     </dependency>
 
-    <!-- Simple Voice Chat API (Make sure 2.5.26 exists in the repo) -->
+    <!-- Simple Voice Chat API -->
 	<dependency>
 	  <groupId>de.maxhenkel.voicechat</groupId>
 	  <artifactId>voicechat-api</artifactId>
@@ -52,14 +52,13 @@
   <!-- BUILD SETTINGS -->
   <build>
     <plugins>
-      <!-- Use the Maven Compiler Plugin to set Java 17 source/target if needed -->
+      <!-- Build Java 8 bytecode for Minecraft 1.16.5 server compatibility. -->
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
         <version>3.8.1</version>
         <configuration>
-          <source>17</source>
-          <target>17</target>
+          <release>8</release>
         </configuration>
       </plugin>
     </plugins>

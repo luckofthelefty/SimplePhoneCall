@@ -30,7 +30,8 @@ public class SimplePhoneCallPlugin extends JavaPlugin {
                     getLogger().info("Voicechat API initialized!");
 
                     // Retrieve the server API
-                    if (api instanceof VoicechatServerApi serverApi) {
+                    if (api instanceof VoicechatServerApi) {
+                        VoicechatServerApi serverApi = (VoicechatServerApi) api;
                         getLogger().info("Registering commands...");
                         getCommand("call").setExecutor(new CallCommand(callManager, ringtonePlayer));
                         getCommand("answer").setExecutor(new AnswerCommand(callManager, serverApi, ringtonePlayer));
